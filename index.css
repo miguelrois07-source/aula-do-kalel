@@ -1,0 +1,107 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Corpo da página */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #0f2027, #203a43, #14532d);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    padding: 20px;
+    flex-wrap: wrap;
+}
+
+/* Caixas dos sistemas */
+.box {
+    width: 350px;
+    min-height: 300px;
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(12px);
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+    color: white;
+    transition: transform 0.3s ease;
+}
+
+.box:hover {
+    transform: translateY(-5px);
+}
+
+/* Títulos */
+h2 {
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+h4 {
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+/* Input */
+input {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    outline: none;
+    font-size: 15px;
+}
+
+/* Botão */
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: white;
+    color: #14532d;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background: #14532d;
+    color: white;
+    transform: scale(1.03);
+}
+
+/* Status */
+#statusSistemaA {
+    margin-top: 15px;
+    font-size: 14px;
+    background: rgba(255,255,255,0.15);
+    padding: 10px;
+    border-radius: 8px;
+}
+
+/* Área de log */
+pre {
+    background: rgba(0,0,0,0.3);
+    padding: 15px;
+    border-radius: 8px;
+    overflow-x: auto;
+    white-space: pre-wrap;
+    font-size: 14px;
+    color: #f1f1f1;
+    min-height: 120px;
+}
+
+/* Cores diferentes para os sistemas */
+.sistema-a {
+    border-top: 5px solid #22c55e;
+}
+
+.sistema-b {
+    border-top: 5px solid #84cc16;
+}
